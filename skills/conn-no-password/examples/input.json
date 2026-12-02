@@ -1,0 +1,5 @@
+{
+  "spec": "spec database host port 5432",
+  "anchor": "database host",
+  "draft": "The database host is db.internal on port 5432."
+}
